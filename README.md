@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/YaswanthKumar25/Leetcode/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/YaswanthKumar25/Leetcode/tree/master/0009-palindrome-number) |
 | [0069-sqrtx](https://github.com/YaswanthKumar25/Leetcode/tree/master/0069-sqrtx) |
+| [0319-bulb-switcher](https://github.com/YaswanthKumar25/Leetcode/tree/master/0319-bulb-switcher) |
 | [0415-add-strings](https://github.com/YaswanthKumar25/Leetcode/tree/master/0415-add-strings) |
 | [0509-fibonacci-number](https://github.com/YaswanthKumar25/Leetcode/tree/master/0509-fibonacci-number) |
 | [2235-add-two-integers](https://github.com/YaswanthKumar25/Leetcode/tree/master/2235-add-two-integers) |
@@ -274,4 +275,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/YaswanthKumar25/Leetcode/tree/master/0496-next-greater-element-i) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/YaswanthKumar25/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
