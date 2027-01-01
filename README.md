@@ -279,4 +279,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/YaswanthKumar25/Leetcode/tree/master/0319-bulb-switcher) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/YaswanthKumar25/Leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
